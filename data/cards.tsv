@@ -1,0 +1,34 @@
+name	colorIdentity	price	isPermanent	manaValue	purposes
+Sol Ring	-	1.50	true	1	RAMP;STAPLE
+Arcane Signet	-	0.75	true	2	RAMP;STAPLE
+Birds of Paradise	G	10.00	true	1	RAMP
+Llanowar Elves	G	0.25	true	1	RAMP
+Rampant Growth	G	0.50	false	2	RAMP
+Nature's Lore	G	3.00	false	2	RAMP
+Farseek	G	0.50	false	2	RAMP
+Cultivate	G	0.50	false	3	RAMP
+Kodama's Reach	G	0.50	false	3	RAMP
+Sakura-Tribe Elder	G	0.50	true	2	RAMP
+Azorius Signet	W,U	1.00	true	2	RAMP
+Dimir Signet	U,B	1.00	true	2	RAMP
+Rakdos Signet	B,R	1.00	true	2	RAMP
+Night's Whisper	B	0.50	false	2	DRAW
+Read the Bones	B	0.25	false	3	DRAW
+Pact of Negation	U	12.25	false	0	REMOVAL
+Harmonize	G	0.50	false	4	DRAW
+Ponder	U	2.00	false	1	DRAW
+Preordain	U	1.00	false	1	DRAW
+Faithless Looting	R	0.50	false	1	DRAW
+Swords to Plowshares	W	2.00	false	1	REMOVAL
+Path to Exile	W	1.00	false	1	REMOVAL
+Generous Gift	W	1.00	false	3	REMOVAL
+Beast Within	G	1.00	false	3	REMOVAL
+Chaos Warp	R	1.00	false	3	REMOVAL
+Counterspell	U	2.00	false	2	REMOVAL
+Negate	U	0.25	false	2	REMOVAL
+Heroic Intervention	G	15.00	false	2	PROTECTION
+Tamiyo's Safekeeping	G	1.00	false	1	PROTECTION
+Swiftfoot Boots -	2.00	true	2	PROTECTION;STAPLE
+Lightning Greaves	-	5.00	true	2	PROTECTION;STAPLE
+Boros Charm	R,W	2.00	false	2	PROTECTION
+Chrome Mox	-	150.00	true	0	RAMP
