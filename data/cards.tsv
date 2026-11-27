@@ -28,7 +28,7 @@ Counterspell	U	2.00	false	2	REMOVAL
 Negate	U	0.25	false	2	REMOVAL
 Heroic Intervention	G	15.00	false	2	PROTECTION
 Tamiyo's Safekeeping	G	1.00	false	1	PROTECTION
-Swiftfoot Boots -	2.00	true	2	PROTECTION;STAPLE
+Swiftfoot Boots	-	2.00	true	2	PROTECTION;STAPLE
 Lightning Greaves	-	5.00	true	2	PROTECTION;STAPLE
 Boros Charm	R,W	2.00	false	2	PROTECTION
 Chrome Mox	-	150.00	true	0	RAMP
