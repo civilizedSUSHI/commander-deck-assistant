@@ -11,7 +11,7 @@ public class Card{
     private final Set<Purpose> purposes;
 
     public Card(String name, Set<Color> colorIdentity, double price,
-                boolean isPermanent, int manaValue, Set<Purpose> purposes) {
+        boolean isPermanent, int manaValue, Set<Purpose> purposes) {
 
         if (name == null || name.isBlank()) {
             throw new IllegalArgumentException("Card name cannot be empty.");
@@ -23,15 +23,13 @@ public class Card{
             throw new IllegalArgumentException("Price and mana value must be nonnegative");
         }
         this.name = name;
-        this.colorIdentity = colorIdentity.isEmpty()
-                ? Set.of()
-                : Collections.unmodifiableSet(EnumSet.copyOf(colorIdentity));
+        this.colorIdentity = colorIdentity.isEmpty() ? Set.of()
+            : Collections.unmodifiableSet(EnumSet.copyOf(colorIdentity));
         this.price = price;
         this.isPermanent = isPermanent;
         this.manaValue = manaValue;
-        this.purposes = purposes.isEmpty()
-                ? Set.of()
-                : Collections.unmodifiableSet(EnumSet.copyOf(purposes));
+        this.purposes = purposes.isEmpty() ? Set.of()
+            : Collections.unmodifiableSet(EnumSet.copyOf(purposes));
     }
 
     public String getName() {

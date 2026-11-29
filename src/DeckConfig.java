@@ -13,16 +13,12 @@ public class DeckConfig {
     private final boolean preferGreenRamp;
     private final Set<String> excludedCardNames;
 
-    public DeckConfig(
-            Set<Color> commanderIdentity,
-            double budget,
-            Map<Purpose, Integer> packageTargets,
-            boolean preferGreenRamp,
-            Set<String> excludedCardNames) {
+    public DeckConfig(Set<Color> commanderIdentity, double budget,
+        Map<Purpose, Integer> packageTargets, boolean preferGreenRamp,
+        Set<String> excludedCardNames) {
 
-        if (commanderIdentity == null
-                || packageTargets == null
-                || excludedCardNames == null) {
+        if (commanderIdentity == null || packageTargets == null || excludedCardNames
+            == null) {
             throw new IllegalArgumentException(
                 "Configuration attributes cannot be null.");
         }
@@ -32,10 +28,8 @@ public class DeckConfig {
         }
 
         // Store an independent, unmodifiable copy of the commander identity.
-        this.commanderIdentity = commanderIdentity.isEmpty()
-                ? Set.of()
-                : Collections.unmodifiableSet(
-                        EnumSet.copyOf(commanderIdentity));
+        this.commanderIdentity = commanderIdentity.isEmpty() ? Set.of() : Collections.unmodifiableSet(
+            EnumSet.copyOf(commanderIdentity));
 
         this.budget = budget;
 
@@ -48,8 +42,7 @@ public class DeckConfig {
         }
 
         // Replace defaults with the requested package counts.
-        for (Map.Entry<Purpose, Integer> entry
-                : packageTargets.entrySet()) {
+        for (Map.Entry<Purpose, Integer> entry : packageTargets.entrySet()) {
 
             Purpose purpose = entry.getKey();
             Integer count = entry.getValue();
@@ -78,8 +71,7 @@ public class DeckConfig {
             exclusions.add(name.trim().toLowerCase(Locale.ROOT));
         }
 
-        this.excludedCardNames =
-                Collections.unmodifiableSet(exclusions);
+        this.excludedCardNames = Collections.unmodifiableSet(exclusions);
     }
 
     public Set<Color> getCommanderIdentity() {
@@ -112,6 +104,6 @@ public class DeckConfig {
 
     public boolean isCardExcluded(String cardName) {
         return excludedCardNames.contains(
-                cardName.trim().toLowerCase(Locale.ROOT));
+            cardName.trim().toLowerCase(Locale.ROOT));
     }
 }

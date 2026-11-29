@@ -12,25 +12,19 @@ public class DeckGenerator {
 
     public Deck generate(CardDatabase database, DeckConfig config) {
         if (database == null || config == null) {
-            throw new IllegalArgumentException(
-                    "Database and configuration cannot be null.");
+            throw new IllegalArgumentException("Database and configuration cannot be null.");
         }
 
-        Map<Purpose, List<Card>> selectedCards =
-                new EnumMap<>(Purpose.class);
+        Map<Purpose, List<Card>> selectedCards = new EnumMap<>(Purpose.class);
 
-        Map<Purpose, List<Card>> candidates =
-                new EnumMap<>(Purpose.class);
+        Map<Purpose, List<Card>> candidates = new EnumMap<>(Purpose.class);
 
-        Map<Purpose, Integer> candidateIndexes =
-                new EnumMap<>(Purpose.class);
+        Map<Purpose, Integer> candidateIndexes = new EnumMap<>(Purpose.class);
 
         for (Purpose purpose : Purpose.values()) {
             selectedCards.put(purpose, new ArrayList<>());
             candidateIndexes.put(purpose, 0);
-            candidates.put(
-                    purpose,
-                    getEligibleCards(database, config, purpose));
+            candidates.put(purpose, getEligibleCards(database, config, purpose));
         }
 
         Set<String> selectedNames = new HashSet<>();
@@ -58,7 +52,7 @@ public class DeckGenerator {
                     index++;
 
                     if (selectedNames.contains(
-                            candidate.getName().toLowerCase())) {
+                        candidate.getName().toLowerCase())) {
                         continue;
                     }
 
@@ -68,8 +62,7 @@ public class DeckGenerator {
                     }
 
                     packageSelection.add(candidate);
-                    selectedNames.add(
-                            candidate.getName().toLowerCase());
+                    selectedNames.add(candidate.getName().toLowerCase());
                     remainingBudget -= candidate.getPrice();
 
                     madeProgress = true;
@@ -86,11 +79,8 @@ public class DeckGenerator {
             int actual = selectedCards.get(purpose).size();
 
             if (actual < requested) {
-                warnings.add(
-                        purpose + " package: requested " + requested
-                                + " cards, but only selected " + actual
-                                + ". Budget or eligible card availability "
-                                + "may be limiting.");
+                warnings.add(purpose + " package: requested " + requested + " cards, but only selected "
+                    + actual + ". Budget or eligible card availability " + "may be limiting.");
             }
         }
 
@@ -101,24 +91,18 @@ public class DeckGenerator {
                 config.getCommanderIdentity().isEmpty()
                         ? DEFAULT_LAND_COUNT : 0;
 
-        return new Deck(
-                selectedCards,
-                basicLands,
-                colorlessLands,
-                warnings);
+        return new Deck(selectedCards, basicLands, colorlessLands, warnings);
     }
 
-    private List<Card> getEligibleCards(
-            CardDatabase database,
-            DeckConfig config,
-            Purpose purpose) {
+    private List<Card> getEligibleCards(CardDatabase database, DeckConfig config,
+        Purpose purpose) {
 
         List<Card> eligible = new ArrayList<>();
 
         for (Card card : database.getCards()) {
             // A card's color identity must be a subset of the commander's
             if (!config.getCommanderIdentity().containsAll(
-                    card.getColorIdentity())) {
+                card.getColorIdentity())) {
                 continue;
             }
 

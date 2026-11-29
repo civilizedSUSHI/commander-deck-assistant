@@ -11,33 +11,25 @@ public class Deck {
     private final int colorlessLandCount;
     private final List<String> warnings;
 
-    public Deck(
-            Map<Purpose, List<Card>> packageCards,
-            Map<Color, Integer> basicLandCounts,
-            int colorlessLandCount,
-            List<String> warnings) {
+    public Deck(Map<Purpose, List<Card>> packageCards,
+        Map<Color, Integer> basicLandCounts, int colorlessLandCount,
+        List<String> warnings) {
 
-        if (packageCards == null
-                || basicLandCounts == null
-                || warnings == null) {
-            throw new IllegalArgumentException(
-                    "Deck attributes cannot be null.");
+        if (packageCards == null || basicLandCounts == null || warnings == null) {
+            throw new IllegalArgumentException("Deck attributes cannot be null.");
         }
 
         if (colorlessLandCount < 0) {
-            throw new IllegalArgumentException(
-                    "Land count cannot be negative.");
+            throw new IllegalArgumentException("Land count cannot be negative.");
         }
 
         // Copy package selections so the generated deck can't
         // accidentally be changed afterward
         EnumMap<Purpose, List<Card>> packages =
-                new EnumMap<>(Purpose.class);
+            new EnumMap<>(Purpose.class);
 
         for (Purpose purpose : Purpose.values()) {
-            List<Card> cards = packageCards.getOrDefault(
-                    purpose, List.of());
-
+            List<Card> cards = packageCards.getOrDefault(purpose, List.of());
             packages.put(purpose, List.copyOf(cards));
         }
 
@@ -45,14 +37,14 @@ public class Deck {
 
         // Store basic lands separately from nonlands
         EnumMap<Color, Integer> lands =
-                new EnumMap<>(Color.class);
+            new EnumMap<>(Color.class);
 
         for (Color color : Color.values()) {
             int count = basicLandCounts.getOrDefault(color, 0);
 
             if (count < 0) {
-                throw new IllegalArgumentException(
-                        "Basic land counts cannot be negative.");
+                throw new IllegalArgumentException
+                    ("Basic land counts cannot be negative.");
             }
 
             lands.put(color, count);
@@ -120,5 +112,4 @@ public class Deck {
     public int getTotalCardCount() {
         return getNonlandCardCount() + getLandCount();
     }
-
 }
