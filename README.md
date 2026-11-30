@@ -134,7 +134,7 @@ WARNINGS:
 
 ## Demonstration
 
-**Project demonstration video:** [Add video link here]
+**Project demonstration video:** https://drive.google.com/file/d/1p_iyzkkrKPx6mOyad9-b6hXjhW_MuPMO/view?usp=sharing
 
 ## Repository
 
