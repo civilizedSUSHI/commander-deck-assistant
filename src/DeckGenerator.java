@@ -100,7 +100,8 @@ public class DeckGenerator {
         List<Card> eligible = new ArrayList<>();
 
         for (Card card : database.getCards()) {
-            // A card's color identity must be a subset of the commander's
+            // A card's color identity has to be a subset of the commander's 
+            // color identity (them's the rules)
             if (!config.getCommanderIdentity().containsAll(
                 card.getColorIdentity())) {
                 continue;
@@ -117,12 +118,18 @@ public class DeckGenerator {
             eligible.add(card);
         }
 
-        // Prefer green ramp when requested
         eligible.sort(Comparator.comparing((Card card) ->
             purpose == Purpose.RAMP && config.prefersGreenRamp() &&
             card.getColorIdentity().contains(Color.GREEN) ? 0 : 1)
-            .thenComparingDouble(Card::getPrice).thenComparingInt(Card::getManaValue)
+            // Gives multicolored cards a price advantage
+            // so that multicolored decks aren't just packages of monocolored cards
+            .thenComparing((Card card) ->
+                config.getCommanderIdentity().size() > 1 &&
+                card.getColorIdentity().size() > 1 ? 0 : 1)
+            .thenComparingDouble(Card::getPrice)
+            .thenComparingInt(Card::getManaValue)
             .thenComparing(Card::getName));
+
         return eligible;
     }
 

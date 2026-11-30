@@ -1,34 +1,231 @@
 name	colorIdentity	price	isPermanent	manaValue	purposes
-Sol Ring	-	1.50	true	1	RAMP;STAPLE
-Arcane Signet	-	0.75	true	2	RAMP;STAPLE
-Birds of Paradise	G	10.00	true	1	RAMP
-Llanowar Elves	G	0.25	true	1	RAMP
-Rampant Growth	G	0.50	false	2	RAMP
-Nature's Lore	G	3.00	false	2	RAMP
-Farseek	G	0.50	false	2	RAMP
-Cultivate	G	0.50	false	3	RAMP
-Kodama's Reach	G	0.50	false	3	RAMP
-Sakura-Tribe Elder	G	0.50	true	2	RAMP
-Azorius Signet	W,U	1.00	true	2	RAMP
-Dimir Signet	U,B	1.00	true	2	RAMP
-Rakdos Signet	B,R	1.00	true	2	RAMP
-Night's Whisper	B	0.50	false	2	DRAW
-Read the Bones	B	0.25	false	3	DRAW
-Pact of Negation	U	12.25	false	0	REMOVAL
-Harmonize	G	0.50	false	4	DRAW
-Ponder	U	2.00	false	1	DRAW
-Preordain	U	1.00	false	1	DRAW
-Faithless Looting	R	0.50	false	1	DRAW
-Swords to Plowshares	W	2.00	false	1	REMOVAL
-Path to Exile	W	1.00	false	1	REMOVAL
-Generous Gift	W	1.00	false	3	REMOVAL
-Beast Within	G	1.00	false	3	REMOVAL
-Chaos Warp	R	1.00	false	3	REMOVAL
-Counterspell	U	2.00	false	2	REMOVAL
-Negate	U	0.25	false	2	REMOVAL
-Heroic Intervention	G	15.00	false	2	PROTECTION
-Tamiyo's Safekeeping	G	1.00	false	1	PROTECTION
-Swiftfoot Boots	-	2.00	true	2	PROTECTION;STAPLE
-Lightning Greaves	-	5.00	true	2	PROTECTION;STAPLE
-Boros Charm	R,W	2.00	false	2	PROTECTION
 Chrome Mox	-	150.00	true	0	RAMP
+Everflowing Chalice	-	1.00	true	0	RAMP
+Walking Ballista	-	15.00	true	0	REMOVAL
+Expedition Map	-	1.00	true	1	RAMP
+Pithing Needle	-	2.00	true	1	REMOVAL
+Sensei's Divining Top	-	35.00	true	1	DRAW;STAPLE
+Skullclamp	-	6.00	true	1	DRAW;STAPLE
+Sol Ring	-	1.50	true	1	RAMP;STAPLE
+Wayfarer's Bauble	-	0.50	true	1	RAMP
+Arcane Signet	-	0.75	true	2	RAMP;STAPLE
+Coldsteel Heart	-	1.00	true	2	RAMP
+Fellwar Stone	-	1.50	true	2	RAMP
+Lightning Greaves	-	5.00	true	2	PROTECTION;STAPLE
+Liquimetal Torque	-	2.00	true	2	RAMP
+Mind Stone	-	1.00	true	2	RAMP;DRAW
+Prismatic Lens	-	0.50	true	2	RAMP
+Swiftfoot Boots	-	2.00	true	2	PROTECTION;STAPLE
+Sword of the Animist	-	5.00	true	2	RAMP
+Thought Vessel	-	2.00	true	2	RAMP;STAPLE
+Burnished Hart	-	0.50	true	3	RAMP
+Commander's Sphere	-	0.50	true	3	RAMP;DRAW
+Worn Powerstone	-	1.00	true	3	RAMP
+Hedron Archive	-	1.00	true	4	RAMP;DRAW
+Solemn Simulacrum	-	1.00	true	4	RAMP;DRAW
+The One Ring	-	90.00	true	4	DRAW;PROTECTION;STAPLE
+Thran Dynamo	-	3.00	true	4	RAMP
+Gilded Lotus	-	2.00	true	5	RAMP
+Duplicant	-	1.00	true	6	REMOVAL
+Meteor Golem	-	0.50	true	7	REMOVAL
+Platinum Angel	-	5.00	true	7	PROTECTION
+Blacksmith's Skill	W	0.50	false	1	PROTECTION
+Path to Exile	W	1.00	false	1	REMOVAL
+Swords to Plowshares	W	2.00	false	1	REMOVAL
+Authority of the Consuls	W	1.00	true	1	PROTECTION
+Esper Sentinel	W	35.00	true	1	DRAW;STAPLE
+Land Tax	W	25.00	true	1	RAMP;STAPLE
+Disenchant	W	0.10	false	2	REMOVAL
+Winds of Abandon	W	4.00	false	2	REMOVAL
+Archivist of Oghma	W	10.00	true	2	DRAW
+Deep Gnome Terramancer	W	8.00	true	2	RAMP
+Knight of the White Orchid	W	1.00	true	2	RAMP
+Pearl Medallion	W	8.00	true	2	RAMP
+Eerie Interlude	W	2.00	false	3	PROTECTION
+Flawless Maneuver	W	15.00	false	3	PROTECTION
+Generous Gift	W	1.00	false	3	REMOVAL
+Teferi's Protection	W	45.00	false	3	PROTECTION;STAPLE
+Archaeomancer's Map	W	4.00	true	3	RAMP
+Mentor of the Meek	W	1.00	true	3	DRAW
+Smuggler's Share	W	12.00	true	3	DRAW
+Tocasia's Welcome	W	2.00	true	3	DRAW
+Wedding Announcement	W	4.00	true	3	DRAW
+Welcoming Vampire	W	2.00	true	3	DRAW
+White Plume Adventurer	W	5.00	true	3	RAMP
+Clever Concealment	W	12.00	false	4	PROTECTION
+Day of Judgment	W	2.00	false	4	REMOVAL
+Faith's Reward	W	1.00	false	4	PROTECTION
+Return to Dust	W	0.25	false	4	REMOVAL
+Semester's End	W	1.00	false	4	PROTECTION
+Settle the Wreckage	W	1.00	false	4	REMOVAL
+Wrath of God	W	3.00	false	4	REMOVAL
+Solitude	W	35.00	true	5	REMOVAL;PROTECTION
+Austere Command	W	1.00	false	6	REMOVAL
+Farewell	W	4.00	false	6	REMOVAL
+Pact of Negation	U	12.25	false	0	REMOVAL
+An Offer You Can't Refuse	U	2.00	false	1	REMOVAL
+Brainstorm	U	2.00	false	1	DRAW
+Consider	U	0.25	false	1	DRAW
+Dive Down	U	0.10	false	1	PROTECTION
+High Tide	U	2.00	false	1	RAMP
+March of Swirling Mist	U	5.00	false	1	PROTECTION
+Opt	U	0.10	false	1	DRAW
+Ponder	U	2.00	false	1	DRAW
+Pongify	U	1.00	false	1	REMOVAL
+Preordain	U	1.00	false	1	DRAW
+Rapid Hybridization	U	1.00	false	1	REMOVAL
+Slip Out the Back	U	1.00	false	1	PROTECTION
+Swan Song	U	10.00	false	1	REMOVAL
+Mystic Remora	U	8.00	true	1	DRAW;STAPLE
+Counterspell	U	2.00	false	2	REMOVAL
+Cyclonic Rift	U	30.00	false	2	REMOVAL;STAPLE
+Dramatic Reversal	U	1.00	false	2	RAMP
+Narset's Reversal	U	2.00	false	2	PROTECTION
+Negate	U	0.25	false	2	REMOVAL
+Reality Shift	U	0.50	false	2	REMOVAL
+Resculpt	U	0.25	false	2	REMOVAL
+Blue Sun's Zenith	U	2.00	false	2	DRAW
+Fierce Guardianship	U	60.00	false	3	REMOVAL;PROTECTION;STAPLE
+Frantic Search	U	0.50	false	3	DRAW
+Teferi's Time Twist	U	0.50	false	3	PROTECTION
+Windfall	U	2.00	false	3	DRAW
+Rhystic Study	U	75.00	true	3	DRAW;STAPLE
+Aetherize	U	0.50	false	4	REMOVAL
+Deep Analysis	U	0.25	false	4	DRAW
+Fact or Fiction	U	0.50	false	4	DRAW
+Coastal Piracy	U	2.00	true	4	DRAW
+Force of Will	U	65.00	false	5	REMOVAL;STAPLE
+Kindred Discovery	U	8.00	true	5	DRAW
+Consecrated Sphinx	U	25.00	true	6	DRAW
+Feign Death	B	0.25	false	1	PROTECTION
+Malakir Rebirth	B	2.00	false	1	PROTECTION
+Reanimate	B	8.00	false	1	STAPLE
+Supernatural Stamina	B	0.10	false	1	PROTECTION
+Undying Malice	B	0.25	false	1	PROTECTION
+Village Rites	B	0.25	false	1	DRAW
+Kaya's Ghostform	B	0.50	true	1	PROTECTION
+Bitter Triumph	B	1.00	false	2	REMOVAL
+Deadly Dispute	B	0.50	false	2	DRAW
+Demonic Tutor	B	75.00	false	2	DRAW;STAPLE
+Feed the Swarm	B	0.50	false	2	REMOVAL
+Go for the Throat	B	0.50	false	2	REMOVAL
+Infernal Grasp	B	0.50	false	2	REMOVAL
+Night's Whisper	B	0.50	false	2	DRAW
+Sign in Blood	B	0.50	false	2	DRAW
+Dockside Chef	B	0.25	true	2	DRAW
+Dismember	B	2.00	false	3	REMOVAL
+Hero's Downfall	B	0.50	false	3	REMOVAL
+Murder	B	0.25	false	3	REMOVAL
+Read the Bones	B	0.25	false	3	DRAW
+Toxic Deluge	B	18.00	false	3	REMOVAL;STAPLE
+Black Market Connections	B	25.00	true	3	DRAW;RAMP
+Murderous Rider	B	1.00	true	3	REMOVAL
+Necropotence	B	35.00	true	3	DRAW;STAPLE
+Phyrexian Arena	B	2.00	true	3	DRAW
+Damnation	B	15.00	false	4	REMOVAL
+Deadly Rollick	B	25.00	false	4	REMOVAL
+Diabolic Tutor	B	0.25	false	4	DRAW
+Snuff Out	B	8.00	false	4	REMOVAL
+Bolas's Citadel	B	8.00	true	6	DRAW
+Faithless Looting	R	0.50	false	1	DRAW
+Pyroblast	R	5.00	false	1	REMOVAL
+Red Elemental Blast	R	5.00	false	1	REMOVAL
+Vandalblast	R	1.00	false	1	REMOVAL
+Ragavan, Nimble Pilferer	R	35.00	true	1	RAMP
+Abrade	R	0.50	false	2	REMOVAL
+Light Up the Stage	R	0.50	false	2	DRAW
+Reckless Impulse	R	0.50	false	2	DRAW
+Wild Magic Surge	R	2.00	false	2	REMOVAL
+Wrenn's Resolve	R	1.00	false	2	DRAW
+Brotherhood's End	R	2.00	false	3	REMOVAL
+Chaos Warp	R	1.00	false	3	REMOVAL
+Deflecting Swat	R	76.00	false	3	PROTECTION;STAPLE
+Jeska's Will	R	20.00	false	3	RAMP;DRAW;STAPLE
+Seething Song	R	1.00	false	3	RAMP
+Wheel of Misfortune	R	5.00	false	3	DRAW
+Valakut Exploration	R	2.00	true	3	DRAW
+Big Score	R	0.50	false	4	DRAW
+Bolt Bend	R	1.00	false	4	PROTECTION
+Chain Reaction	R	1.00	false	4	REMOVAL
+Outpost Siege	R	1.00	true	4	DRAW
+Blasphemous Act	R	2.00	false	9	REMOVAL
+Nature's Claim	G	0.50	false	1	REMOVAL
+Snakeskin Veil	G	0.25	false	1	PROTECTION
+Tamiyo's Safekeeping	G	1.00	false	1	PROTECTION
+Veil of Summer	G	8.00	false	1	PROTECTION
+Arbor Elf	G	0.50	true	1	RAMP
+Birds of Paradise	G	10.00	true	1	RAMP
+Elvish Mystic	G	0.25	true	1	RAMP
+Fyndhorn Elves	G	0.50	true	1	RAMP
+Llanowar Elves	G	0.25	true	1	RAMP
+Sylvan Safekeeper	G	15.00	true	1	PROTECTION
+Explore	G	0.50	false	2	RAMP
+Farseek	G	0.50	false	2	RAMP
+Heroic Intervention	G	15.00	false	2	PROTECTION
+Nature's Lore	G	3.00	false	2	RAMP
+Ram Through	G	0.25	false	2	REMOVAL
+Rampant Growth	G	0.50	false	2	RAMP
+Return to Nature	G	0.25	false	2	REMOVAL
+Three Visits	G	5.00	false	2	RAMP
+Kenrith's Transformation	G	1.00	true	2	REMOVAL
+Sakura-Tribe Elder	G	0.50	true	2	RAMP
+Beast Within	G	1.00	false	3	REMOVAL
+Cultivate	G	0.50	false	3	RAMP
+Hunter's Insight	G	0.50	false	3	DRAW
+Kodama's Reach	G	0.50	false	3	RAMP
+Krosan Grip	G	0.50	false	3	REMOVAL
+Farhaven Elf	G	0.25	true	3	RAMP
+Garruk's Uprising	G	0.50	true	3	DRAW
+Llanowar Visionary	G	0.25	true	3	RAMP;DRAW
+Song of the Dryads	G	4.00	true	3	REMOVAL
+Tribute to the World Tree	G	12.00	true	3	DRAW
+Wood Elves	G	1.00	true	3	RAMP
+Force of Vigor	G	12.00	false	4	REMOVAL
+Harmonize	G	0.50	false	4	DRAW
+Beast Whisperer	G	3.00	true	4	DRAW
+Greater Good	G	4.00	true	4	DRAW
+Guardian Project	G	8.00	true	4	DRAW
+Return of the Wildspeaker	G	2.00	false	5	DRAW
+Asceticism	G	4.00	true	5	PROTECTION
+Rishkar's Expertise	G	2.00	false	6	DRAW
+The Great Henge	G	45.00	true	9	RAMP;DRAW;STAPLE
+Dovin's Veto	W,U	2.00	false	2	REMOVAL
+Azorius Signet	W,U	1.00	true	2	RAMP
+Teferi, Time Raveler	W,U	6.00	true	3	REMOVAL;PROTECTION
+Supreme Verdict	W,U	2.00	false	4	REMOVAL
+Damn	W,B	2.00	false	2	REMOVAL
+Orzhov Signet	W,B	1.00	true	2	RAMP
+Talisman of Hierarchy	W,B	2.00	true	2	RAMP
+Anguished Unmaking	W,B	2.00	false	3	REMOVAL
+Vindicate	W,B	2.00	false	3	REMOVAL
+Boros Charm	W,R	2.00	false	2	PROTECTION
+Boros Signet	W,R	1.00	true	2	RAMP
+Selesnya Charm	W,G	0.50	false	2	REMOVAL
+Selesnya Signet	W,G	1.00	true	2	RAMP
+Knight of Autumn	W,G	1.00	true	3	REMOVAL
+Drown in the Loch	U,B	2.00	false	2	REMOVAL
+Baleful Strix	U,B	2.00	true	2	DRAW
+Dimir Signet	U,B	1.00	true	2	RAMP
+Hostage Taker	U,B	1.00	true	4	REMOVAL
+Expressive Iteration	U,R	3.00	false	2	DRAW
+Izzet Signet	U,R	1.00	true	2	RAMP
+Electrolyze	U,R	0.50	false	3	REMOVAL;DRAW
+Prismari Command	U,R	1.00	false	3	DRAW;REMOVAL
+Growth Spiral	U,G	0.50	false	2	RAMP;DRAW
+Coiling Oracle	U,G	0.50	true	2	RAMP;DRAW
+Hydroid Krasis	U,G	5.00	true	2	DRAW
+Simic Signet	U,G	1.00	true	2	RAMP
+Terminate	B,R	0.50	false	2	REMOVAL
+Rakdos Signet	B,R	1.00	true	2	RAMP
+Bedevil	B,R	1.00	false	3	REMOVAL
+Kolaghan's Command	B,R	2.00	false	3	REMOVAL;DRAW
+Mayhem Devil	B,R	2.00	true	3	REMOVAL
+Abrupt Decay	B,G	3.00	false	2	REMOVAL
+Assassin's Trophy	B,G	3.00	false	2	REMOVAL
+Golgari Signet	B,G	1.00	true	2	RAMP
+Maelstrom Pulse	B,G	4.00	false	3	REMOVAL
+Putrefy	B,G	0.50	false	3	REMOVAL
+Atarka's Command	R,G	2.00	false	2	RAMP
+Domri's Ambush	R,G	0.50	false	2	REMOVAL
+Gruul Signet	R,G	1.00	true	2	RAMP
+Rhythm of the Wild	R,G	2.00	true	3	PROTECTION
