@@ -1,4 +1,3 @@
-
 import java.io.IOException;
 import java.nio.file.Path;
 import java.util.EnumMap;
@@ -8,6 +7,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Scanner;
 import java.util.Set;
+import java.nio.file.Files;
 
 public class Main {
 
@@ -26,7 +26,20 @@ public class Main {
             DeckGenerator generator = new DeckGenerator();
             Deck deck = generator.generate(database, config);
 
-            displayDeck(deck);
+            String deckOutput = DeckFormatter.format(deck);
+            System.out.print(deckOutput);
+
+            System.out.print("\nSave deck to generated_deck.txt? (y/n): ");
+            String saveChoice = scanner.nextLine().trim();
+
+            if (saveChoice.equalsIgnoreCase("y")) {
+                try {
+                    Files.writeString(Path.of("generated_deck.txt"), deckOutput);
+                    System.out.println("Deck successfully saved.");
+                } catch (IOException e) {
+                    System.err.println("Could not save deck: " + e.getMessage());
+                }
+            }
 
         } catch (IOException e) {
             System.err.println("Could not load card database: " + e.getMessage());
@@ -144,59 +157,5 @@ public class Main {
             throw new IllegalArgumentException(
                 "Please enter a nonnegative whole number.");
         }
-    }
-
-    private static void displayDeck(Deck deck) {
-        System.out.println("========== GENERATED DECK SKELETON ==========");
-
-        for (Purpose purpose : Purpose.values()) {
-            List<Card> cards = deck.getCardsForPurpose(purpose);
-
-            System.out.println("\n" + purpose + " (" + cards.size() + "):");
-
-            for (Card card : cards) {
-                System.out.printf("  %-30s $%.2f%n", card.getName(), card.getPrice());
-            }
-        }
-
-        System.out.println("\nBASIC LANDS:");
-
-        for (Map.Entry<Color, Integer> entry
-            : deck.getBasicLandCounts().entrySet()) {
-
-            if (entry.getValue() > 0) {
-                System.out.println("  " + getBasicLandName(entry.getKey()) + ": " +
-                entry.getValue());
-            }
-        }
-
-        if (deck.getColorlessLandCount() > 0) {
-            System.out.println("  Wastes: "
-                + deck.getColorlessLandCount());
-        }
-
-        System.out.println("\n========== DECK SKELETON SUMMARY ==========");
-        System.out.println("Nonland cards: " + deck.getNonlandCardCount());
-        System.out.println("Lands: " + deck.getLandCount());
-        System.out.println("Total skeleton size: " + deck.getTotalCardCount());
-        System.out.printf("Total estimated cost: $%.2f%n", deck.getTotalCost());
-
-        if (!deck.getWarnings().isEmpty()) {
-            System.out.println("\nWARNINGS:");
-
-            for (String warning : deck.getWarnings()) {
-                System.out.println("  - " + warning);
-            }
-        }
-    }
-
-    private static String getBasicLandName(Color color) {
-        return switch (color) {
-            case WHITE -> "Plains";
-            case BLUE -> "Island";
-            case BLACK -> "Swamp";
-            case RED -> "Mountain";
-            case GREEN -> "Forest";
-        };
     }
 }
