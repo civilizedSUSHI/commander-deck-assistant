@@ -9,16 +9,32 @@ import java.util.Scanner;
 import java.util.Set;
 import java.nio.file.Files;
 
+/**
+ * Main.java
+ * 
+ * Entry point for the program.
+ * 
+ * @author Nevan Boyle
+ * 
+ * @version Nov 30, 2026
+ * 
+ */
+
 public class Main {
 
+    // Loads the card database, collects user preferences, generates a deck,
+    // and presents the result as a readable text representation.
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {
+            // The database path is relative to the project root.
+            // This allows the porgram to load the card database without an etxernal service.
             CardDatabase database = new CardDatabase(Path.of("data", "cards.tsv"));
 
             System.out.println("=== Commander Deck Assistant ===");
             System.out.println("Loaded " + database.getCards().size()
                 + " cards from the database.\n");
 
+            // Default package sizes are used when the user doesn't enter a value
             DeckConfig config = getUserConfiguration(scanner);
 
             System.out.println("\nGenerating deck...\n");
@@ -107,6 +123,7 @@ public class Main {
                     + abbreviation);
             };
 
+            // Reject duplicate colors
             if (!colors.add(color)) {
                 throw new IllegalArgumentException("Duplicate color: " + abbreviation);
             }
@@ -115,6 +132,8 @@ public class Main {
         return colors;
     }
 
+    // Reads and validates a nonnegative finite budget.
+    // We reject NaN and infinity, too, to ensure smooth budget comparisons.
     private static double readDouble(
         Scanner scanner, String prompt) {
 

@@ -139,3 +139,14 @@ WARNINGS:
 ## Repository
 
 [GitHub — Commander Deck Assistant](https://github.com/civilizedSUSHI/commander-deck-assistant)
+
+## AI Assistance and Learning
+
+AI tools were used throughout this project for instruction. I used AI to learn new Java topics and discuss implementation approaches. The following concepts were introduced to me during this project, previously beyond my coursework:
+
+- **Some Java language features:** Enums, constructors, accessors, encapsulation
+- **Collections & data structures:** The `Set` interface, `EnumSet`, immutable collections with `Set.of()`, unmodifiable collections with `Collections.unmodifiableSet()`, defensive copying
+- **Java standard library:** NIO.2 operations with `Path` and `Files`
+- **File handling & data parsing:** Reading and parsing data (TSV file)
+
+AI did not generate code; I used it to understand my particular approaches, compare alternative approaches, understand errors in my programming, and gain an understanding of new concepts.

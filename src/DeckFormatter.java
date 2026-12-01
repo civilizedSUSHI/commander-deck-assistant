@@ -2,13 +2,29 @@ import java.util.List;
 import java.util.Map;
 import java.util.Locale;
 
-public class DeckFormatter {
+/**
+ * DeckFormatter.java
+ * 
+ * Converts a Deck into a readable text representation.
+ * Keeping the formatting separate from generation itself allows the same deck
+ * data to be displayed in the terminal and written to a file (rather than lost
+ * as a one-time generation to the terminal).
+ * 
+ * @author Nevan Boyle
+ * 
+ * @version Nov 30, 2026
+ * 
+ */
 
+public class DeckFormatter {
+    // Produces a textual summary of the deck
     public static String format(Deck deck) {
         StringBuilder output = new StringBuilder();
 
         output.append("========== GENERATED DECK SKELETON ==========\n");
 
+        // Display every purpose — including empty packages — so the output
+        // communicates which categories were enabled and which (if any) were unfilled
         for (Purpose purpose : Purpose.values()) {
             List<Card> cards = deck.getCardsForPurpose(purpose);
 
@@ -16,6 +32,8 @@ public class DeckFormatter {
                 .append("):\n");
 
             for (Card card : cards) {
+                // Fixed-width card names keep prices vertically aligned,
+                // thus providing easier reading
                 output.append(String.format(Locale.ROOT, "  %-30s $%.2f%n",
                     card.getName(), card.getPrice()));
             }
@@ -54,6 +72,9 @@ public class DeckFormatter {
         return output.toString();
     }
 
+    // Converts the Color enum values into corresponding basic land names.
+    // White (W) corresponds to a Plains; Blue (U) corresponds to an Island;
+    // and so on and so forth.
     private static String getBasicLandName(Color color) {
         return switch (color) {
             case WHITE -> "Plains";

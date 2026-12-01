@@ -4,12 +4,34 @@ import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
 
+/**
+ * Deck.java
+ * 
+ * Represents the generated Commander deck skeleton.
+ *
+ * Nonland cards are ogranized into Purpose "packages": groups of cards
+ * selected for a particular role, such as ramp, draw, removal, or protection.
+ * Each package corresponds to a Purpose. Packages have associated target counts
+ * specific to that package.
+ *
+ * The deck stores its basic land distribution and warnings about
+ * package targets (corresponding Purpose tarrgets) that could not be met.
+ *
+ * Selections are stored separately from the generation process (this is a pattern).
+ * 
+ * @author Nevan Boyle
+ * 
+ * @version Nov 30, 2026
+ * 
+ */
+
 public class Deck {
     private final Map<Purpose, List<Card>> packageCards;
     private final Map<Color, Integer> basicLandCounts;
     private final int colorlessLandCount;
     private final List<String> warnings;
 
+    // Creates a deck from the generator's selections
     public Deck(Map<Purpose, List<Card>> packageCards,
         Map<Color, Integer> basicLandCounts, int colorlessLandCount,
         List<String> warnings) {

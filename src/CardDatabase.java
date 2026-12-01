@@ -9,7 +9,21 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 
+/**
+ * CardDatabase.java
+ * 
+ * Loads the local card database and converts its entries
+ * into Cards. Also vlaidates the database structure and rejects
+ * both malformed entries and duplicate names.
+ * 
+ * @author Nevan Boyle
+ * 
+ * @version Nov 30, 2026
+ * 
+ */
+
 public class CardDatabase {
+    // Detects bad database files before processing
     private static final String HEADER =
         "name\tcolorIdentity\tprice\tisPermanent\tmanaValue\tpurposes";
 
@@ -19,8 +33,10 @@ public class CardDatabase {
         this.cards = loadCards(filePath);
     }
 
+    // Reads database line by line, parsing and checking for duplicate card names
     private List<Card> loadCards(Path filePath) throws IOException {
         List<Card> loadedCards = new ArrayList<>();
+        // HashSet is efficient duplicate detection
         Set<String> cardNames = new HashSet<>();
 
         try (BufferedReader reader = Files.newBufferedReader(filePath)) {
@@ -63,6 +79,8 @@ public class CardDatabase {
     }
 
     private Card parseCard(String line) {
+        // Keeps trailing blank fields in order to detect bad entries
+        // that might otherwise escape undetected
         String[] fields = line.split("\t", -1);
 
         if (fields.length != 6) {
@@ -80,6 +98,8 @@ public class CardDatabase {
         return new Card(name, colorIdentity, price, isPermanent, manaValue, purposes);
     }
 
+    // Converts "WUBRG" into appropriate Color enum values.
+    // Empty corresponds to colorless
     private Set<Color> parseColors(String value) {
         Set<Color> colors = EnumSet.noneOf(Color.class);
 
@@ -103,7 +123,7 @@ public class CardDatabase {
 
         return colors;
     }
-
+    // Converts purposes separated by semicolons into Purpose enum values
     private Set<Purpose> parsePurposes(String value) {
         Set<Purpose> purposes = EnumSet.noneOf(Purpose.class);
 
@@ -117,7 +137,8 @@ public class CardDatabase {
 
         return purposes;
     }
-
+    // This makes it so we only accept explicit answers of true or false.
+    // Boolean.parseBoolean() normally treats invalid input as false.
     private boolean parseBoolean(String value) {
         return switch (value.trim().toLowerCase()) {
             case "true" -> true;
